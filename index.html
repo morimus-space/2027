@@ -426,7 +426,7 @@
     const rawId = (params.get("id") || "").trim().toLowerCase();
     const hasCode = rawId.length > 0;
 
-    // 2. Оновлені повідомлення для пустишок (прив'язані до конкретних кодів)
+    // 2. Повідомлення для пустишок (40 шт., прив'язані до конкретних кодів)
     const emptyMap = {
       "a3kz": "«Хто шукає, той завжди знайде!» — скарб десь у наступному білетику.",
       "c8mx": "«Солдатику, добре шукай!» — твій подарунок ще попереду.",
@@ -480,19 +480,19 @@
       return hash % max;
     }
 
-        // 3. Switch/Case на 10 призових кодів + точне зіставлення пустишок
+    // 3. Switch/Case на 10 призових кодів + точне зіставлення пустишок
     function resolveTicket(id) {
       switch (id) {
-        case "xk7p": return { win: true, text: "Солене печиво" };
-        case "m2qv": return { win: true, text: "Подарунок 2" };
-        case "b9tn": return { win: true, text: "Подарунок 3" };
-        case "f4rz": return { win: true, text: "Подарунок 4" };
-        case "w6mc": return { win: true, text: "Подарунок 5" };
-        case "j8dy": return { win: true, text: "Подарунок 6" };
-        case "n3hs": return { win: true, text: "Подарунок 7" };
-        case "p5la": return { win: true, text: "Подарунок 8" };
-        case "r1gk": return { win: true, text: "Подарунок 9" };
-        case "v7bw": return { win: true, text: "Подарунок 10" };
+        case "xk7p": return { win: true, text: "Oreo Choc Milk" };
+        case "m2qv": return { win: true, text: "50 шагів" };
+        case "b9tn": return { win: true, text: "Truff Royal" };
+        case "f4rz": return { win: true, text: "Печиво Leibnitz" };
+        case "w6mc": return { win: true, text: "Rio Mare з тунцем" };
+        case "j8dy": return { win: true, text: "Гріссіні традиційні" };
+        case "n3hs": return { win: true, text: "Солене печиво з сиром і томатами" };
+        case "p5la": return { win: true, text: "Напій Hata Kosen" };
+        case "r1gk": return { win: true, text: "ChokoBoom" };
+        case "v7bw": return { win: true, text: "Knopers" };
         default: {
           if (emptyMap[id]) {
             return { win: false, text: emptyMap[id] };
